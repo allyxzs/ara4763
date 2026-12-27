@@ -1,0 +1,33 @@
+{
+ "n": 4763,
+ "name": "Theatre Comedy Guide",
+ "function": "Interactive theatre comedy guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ff9770",
+ "layout": "balcony",
+ "port": 47630,
+ "defaults": [
+  36.0,
+  9.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  27.0,
+  3.38,
+  17.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (comic scenes)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"38\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\"/><circle cx=\"46\" cy=\"50\" r=\"5\" fill=\"#ff9770\"/><circle cx=\"74\" cy=\"50\" r=\"5\" fill=\"#ff9770\"/><path d=\"M40 70 q20 18 40 0\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
